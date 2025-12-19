@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMKM Kediri: Kekuatan Lokal dan Dampak Ekonomi</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <!-- Custom Tailwind Config using User's Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kediri-primary': '#E53E3E', // Vibrant Red/Crimson
+                        'kediri-light': '#FC8181',   // Light Red
+                        'kediri-dark-hover': '#C53030', // Dark Red for hover
+                        'kediri-bg': '#fcf8f7', // User's requested soft background
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- User's requested custom styles -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        /* Setting the background and font as requested */
+        body {
+            background-color: #fcf8f7; 
+            font-family: 'Inter', sans-serif;
+            color: #1a202c; /* Default dark text color */
+        }
+        .color-primary { color: #E53E3E; } /* Vibrant Red/Crimson */
+        .bg-primary { background-color: #E53E3E; }
+        .bg-primary-light { background-color: #FC8181; } /* Light Red */
+        .hover\:bg-primary-dark:hover { background-color: #C53030; } /* Dark Red for hover */
+        .ring-primary { ring-color: #E53E3E; }
+        /* Custom class for the primary button to ensure hover effect */
+        .btn-primary {
+            background-color: #E53E3E;
+            color: white;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .btn-primary:hover {
+            background-color: #C53030;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex items-center justify-between h-20">
+                <a href="#" class="flex items-center space-x-2">
+                    <!-- Icon replaced with a simple logo placeholder, colored red -->
+                    <i class="fa-solid fa-store w-8 h-8 color-primary text-3xl"></i>
+                    <span class="text-2xl font-extrabold color-primary tracking-tight">UMKM Kediri</span>
+                </a>
+
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="../index.html" class="text-gray-600 hover:color-primary transition duration-300">Beranda</a>
+                    <a href="#" class="text-gray-600 hover:color-primary transition duration-300">Tentang</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-gray-600 hover:color-primary hover:bg-red-50 transition duration-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden absolute w-full bg-white shadow-xl py-2 z-50">
+            <a href="../index.html" class="mobile-nav-item block px-4 py-3 text-gray-800 hover:bg-red-50">Beranda</a>
+            <a href="#" class="mobile-nav-item block px-4 py-3 text-gray-800 hover:bg-red-50">Tentang</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative pt-16 pb-24 md:pt-24 md:pb-32 overflow-hidden
+        bg-[linear-gradient(153deg,rgba(229,115,62,1)_20%,rgba(229,62,62,1)_71%)]">
+
+        <!-- Decorative white lines -->
+        <!-- Decorative random scribble lines -->
+        <div class="absolute inset-0 pointer-events-none opacity-60">
+
+            <!-- Scribble Line 1 -->
+            <svg class="absolute bottom-20 left-0 w-full h-16" xmlns="http://www.w3.org/2000/svg" fill="none">
+                <path d="M0 30 
+                        C 120 10, 240 50, 360 25 
+                        S 600 60, 750 20 
+                        S 1050 40, 1440 30"
+                    stroke="white" stroke-width="3" stroke-linecap="round" />
+            </svg>
+
+            <!-- Scribble Line 2 -->
+            <svg class="absolute bottom-36 left-0 w-full h-14" xmlns="http://www.w3.org/2000/svg" fill="none">
+                <path d="M0 20 
+                        C 150 40, 300 0, 450 35
+                        S 750 10, 900 30
+                        S 1200 15, 1440 25"
+                    stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+            </svg>
+        </div>
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-center text-center">
+
+            <!-- Text -->
+            <div class="lg:w-1/2 mb-12 lg:mb-0">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 text-white">
+                    Tentang <span class="text-[#FFD662]">UMKM Lokal</span> Kediri 
+                    <i class="fa-solid fa-heart text-[#FFD662]"></i>
+                </h1>
+
+                <p class="text-lg text-white mb-8 opacity-90">
+                    Temukan berbagai produk unggulan dan layanan terbaik dari Usaha Mikro, Kecil, dan Menengah di Kediri. 
+                    Dukung ekonomi lokal, temukan kualitas terbaik.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Wave -->
+        <svg class="absolute bottom-0 left-0 w-full h-auto text-white z-0"
+            viewBox="0 0 1440 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 50C240 100 480 0 720 0C960 0 1200 100 1440 50V100H0V50Z" fill="white"/>
+        </svg>
+    </section>
+
+    <!-- Detailed Text Section (Profil UMKM) -->
+    <section id="profil" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-extrabold color-primary sm:text-4xl mb-4">Profil Umum UMKM Kediri</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Sektor UMKM di Kediri tumbuh pesat, mencakup berbagai bidang mulai dari manufaktur kecil hingga jasa kreatif.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Text Block 1: Sektor dan Distribusi -->
+                <div class="p-6 rounded-xl shadow-lg border border-kediri-light/50 bg-kediri-bg">
+                    <h3 class="text-2xl font-bold text-kediri-primary mb-3">Keberagaman Sektor Usaha</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        UMKM Kediri tidak hanya didominasi oleh kuliner khas seperti tahu takwa dan getuk pisang. Sektor kerajinan, terutama tenun ikat, memiliki warisan budaya yang kuat. Selain itu, banyak UMKM bergerak di bidang jasa seperti pariwisata lokal dan industri kreatif digital. Keberagaman ini mencerminkan adaptabilitas dan potensi inovasi yang tinggi di kalangan pelaku usaha.
+                    </p>
+                    <p class="mt-4 text-gray-700 leading-relaxed">
+                        Pemerintah kota secara aktif memfasilitasi pelatihan dan akses modal untuk memastikan sektor ini dapat bersaing di pasar nasional maupun global. Sentra-sentra produksi lokal menjadi pusat kegiatan ekonomi yang menggerakkan roda perekonomian di tingkat kelurahan dan kecamatan.
+                    </p>
+                </div>
+
+                <!-- Text Block 2: Dampak Sosial dan Budaya -->
+                <div class="p-6 rounded-xl shadow-lg border border-kediri-light/50 bg-kediri-bg" id="dampak">
+                    <h3 class="text-2xl font-bold text-kediri-primary mb-3">Dampak Ekonomi dan Sosial</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Dampak UMKM Kediri melampaui angka-angka ekonomi. Secara sosial, UMKM berperan penting dalam mengurangi kesenjangan pendapatan dan menciptakan lapangan kerja bagi masyarakat, terutama ibu rumah tangga dan pemuda. Ini adalah benteng ketahanan ekonomi yang terbukti tangguh menghadapi gejolak pasar.
+                    </p>
+                    <p class="mt-4 text-gray-700 leading-relaxed">
+                        Dari sisi budaya, banyak UMKM yang berfungsi sebagai pewaris dan pelestari tradisi lokal. Misalnya, Tenun Ikat Bandar Kidul tidak hanya menjual kain, tetapi juga menjual cerita tentang warisan leluhur. Dengan mendukung UMKM, kita turut menjaga kekayaan budaya Kediri tetap hidup dan relevan di era modern.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-16 sm:py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center color-primary">Lokasi Kami</h2>
+            <div class="bg-white rounded-xl shadow-2xl overflow-hidden ring-4 ring-primary-light ring-offset-4">                       
+                <div class="relative w-full aspect-[4/3] sm:aspect-[16/9] lg:aspect-[21/9]">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3422.640582968833!2d112.03149697432289!3d-7.814802377598114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e785768ecfb4023%3A0x5fc6d62e87f1e0d!2sJalan%20Ir.%20Sutami%20No.16%2C%20Banjaran%2C%20Kec.%20Kota%2C%20Kota%20Kediri%2C%20Jawa%20Timur%2064182!5e1!3m2!1sid!2sid!4v1763626948864!5m2!1sid!2sid"
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="absolute inset-0 w-full h-full"
+                    ></iframe>
+                </div>
+            </div>
+            <div class="mt-10 text-center">
+                <p class="text-gray-700 font-semibold text-lg">
+                    Pusat Informasi UMKM Kediri:
+                </p>
+                <p class="text-gray-500">
+                    Jalan Ir. Sutami No.16, Banjaran, Kec. Kota, Kota Kediri, Jawa Timur 64182
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+        <!-- Footer -->
+    <footer class="relative overflow-hidden py-6 text-white" 
+            style="background: linear-gradient(135deg, #E53E3E 0%, #C53030 50%, #B91C1C 100%);">
+        
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-white/15 backdrop-blur-md rounded-xl flex items-center justify-center border border-white/20 shadow-lg">
+                        <i class="fa-solid fa-store text-lg text-white"></i>
+                    </div>
+                    <div>
+                        <span class="text-lg font-black tracking-tighter uppercase block leading-none">UMKM<span class="text-red-200">Kediri</span></span>
+                        <span class="text-[10px] text-red-100/70 tracking-[0.2em] uppercase">Local Pride</span>
+                    </div>
+                </div>
+
+                <div class="flex gap-3">
+                    <a href="https://wa.me/6285791361683" target="_blank"
+                    class="w-8 h-8 rounded-lg bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/10 hover:bg-white hover:text-green-500 transition-all duration-300 group">
+                        <i class="fa-brands fa-whatsapp text-sm group-hover:scale-110"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-2">
+                <p class="text-[10px] text-red-100/50 font-medium tracking-widest uppercase">
+                    UMKM KEDIRI — SEMANGAT LOKAL
+                </p>
+                <p class="text-[10px] text-red-100/50 tracking-widest uppercase">
+                    Made with <i class="fa-solid fa-heart text-white/80 mx-0.5"></i>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
