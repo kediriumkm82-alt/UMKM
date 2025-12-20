@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UMKM Kediri: Kekuatan Lokal dan Dampak Ekonomi</title>
     <!-- Load Tailwind CSS -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛍️</text></svg>">
     <script src="https://cdn.tailwindcss.com"></script>
     <link
     rel="stylesheet"
@@ -38,6 +39,9 @@
             font-family: 'Inter', sans-serif;
             color: #1a202c; /* Default dark text color */
         }
+        html {
+            scroll-behavior: smooth;
+        }
         .color-primary { color: #E53E3E; } /* Vibrant Red/Crimson */
         .bg-primary { background-color: #E53E3E; }
         .bg-primary-light { background-color: #FC8181; } /* Light Red */
@@ -58,7 +62,7 @@
     <!-- Header & Navigation -->
     <header class="sticky top-0 z-50 bg-white shadow-lg">
         <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-            <nav class="flex items-center justify-between h-20">
+            <nav class="flex items-center justify-between h-14 md:h-20">
                 <a href="#" class="flex items-center space-x-2">
                     <!-- Icon replaced with a simple logo placeholder, colored red -->
                     <i class="fa-solid fa-store w-8 h-8 color-primary text-3xl"></i>
@@ -67,7 +71,7 @@
 
                 <div class="hidden md:flex space-x-8 font-medium">
                     <a href="../index.html" class="text-gray-600 hover:color-primary transition duration-300">Beranda</a>
-                    <a href="#" class="text-gray-600 hover:color-primary transition duration-300">Tentang</a>
+                    <a href="#profil" class="text-gray-600 hover:color-primary transition duration-300">Tentang</a>
                 </div>
 
                 <!-- Mobile Menu Button -->
@@ -80,7 +84,7 @@
         <!-- Mobile Menu Dropdown -->
         <div id="mobile-menu" class="hidden md:hidden absolute w-full bg-white shadow-xl py-2 z-50">
             <a href="../index.html" class="mobile-nav-item block px-4 py-3 text-gray-800 hover:bg-red-50">Beranda</a>
-            <a href="#" class="mobile-nav-item block px-4 py-3 text-gray-800 hover:bg-red-50">Tentang</a>
+            <a href="#profil" class="mobile-nav-item block px-4 py-3 text-gray-800 hover:bg-red-50">Tentang</a>
         </div>
     </header>
 
@@ -233,6 +237,36 @@
             </div>
         </div>
     </footer>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const hamburgerIcon = document.getElementById('hamburger-icon');
+        const closeIcon = document.getElementById('close-icon');
 
+        menuBtn.addEventListener('click', () => {
+            // 1. Toggle visibility menu
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            
+            // 2. Ganti ikon (Hamburger <-> X)
+            if (isHidden) {
+                hamburgerIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            } else {
+                hamburgerIcon.classList.add('hidden');
+                closeIcon.classList.remove('hidden');
+            }
+        });
+
+        // Optional: Tutup menu jika user mengklik area di luar menu
+        window.addEventListener('click', (e) => {
+            if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+                hamburgerIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            }
+        });
+    });
+</script>
 </body>
 </html>
